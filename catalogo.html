@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17243b"><meta name="description" content="Explora la formación IT de Pronoide por áreas, tecnologías y necesidades de tu empresa."><title>Catálogo de formación IT | Pronoide</title><style>
+:root{--navy:#17243b;--blue:#315a78;--orange:#e64b19;--ink:#263449;--muted:#657286;--paper:#fff;--soft:#f4f7fa;--line:#e4e9ef;--radius:22px;--shadow:0 18px 55px rgba(23,36,59,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(228,233,239,.85)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:1.38rem;letter-spacing:-.06em;color:var(--navy)}.brandmark{display:flex;align-items:center}.brandmark i{display:block;width:29px;height:38px;border-radius:50%;margin-right:-7px;border:2px solid white;background:var(--navy)}.brandmark i:nth-child(2){background:#315a78}.brandmark i:nth-child(3){background:var(--orange)}.brand small{font-size:.66rem;display:block;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:-4px}
+nav{display:flex;align-items:center;gap:27px;font-size:.91rem;font-weight:650;color:#3e4b5e}nav a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:var(--orange);color:#fff;font-weight:750;border:1px solid var(--orange);transition:.2s}.btn:hover{background:#c83e13;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--navy);border-color:#cbd4df}.btn.outline:hover{border-color:var(--orange);color:var(--orange)}.menu{display:none;border:0;background:none;font-size:1.6rem;color:var(--navy)}
+.hero{padding:82px 0 74px;background:radial-gradient(circle at 85% 20%,#fce9e1 0,transparent 28%),linear-gradient(180deg,#fbfcfd,#fff)}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:58px;align-items:center}.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:850}.hero h1{font-size:clamp(2.8rem,5.5vw,5.25rem);line-height:1.02;letter-spacing:-.065em;color:var(--navy);margin:18px 0 22px}.hero h1 span{color:var(--orange)}.hero p{font-size:1.18rem;line-height:1.7;color:#5b687a;max-width:590px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{font-size:.85rem;color:var(--muted);margin-top:18px}.hero-photo{position:relative}.hero-photo img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}.photo-tag{position:absolute;bottom:22px;left:-24px;background:#fff;padding:18px 22px;border-radius:16px;box-shadow:var(--shadow);max-width:235px}.photo-tag strong{display:block;color:var(--navy);font-size:1.08rem}.photo-tag span{font-size:.83rem;color:var(--muted)}
+.stats{padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{text-align:center}.stat strong{display:block;font-size:2.35rem;letter-spacing:-.05em;color:var(--navy);line-height:1.1}.stat span{font-size:.9rem;color:var(--muted)}
+section{padding:88px 0}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;letter-spacing:-.055em;color:var(--navy);margin:12px 0 14px}.section-head p{color:var(--muted);font-size:1.08rem;margin:0}.areas{background:var(--soft)}.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.area{background:#fff;border:1px solid var(--line);padding:26px;border-radius:18px;min-height:190px;transition:.2s}.area:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2c2b1}.ico{width:44px;height:44px;border-radius:13px;background:#fff0eb;color:var(--orange);display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px}.area h3{margin:0 0 7px;color:var(--navy);font-size:1.12rem}.area p{margin:0;color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split img{width:100%;height:440px;object-fit:cover;border-radius:24px}.feature-list{display:grid;gap:22px;margin-top:30px}.feature{display:grid;grid-template-columns:42px 1fr;gap:15px}.feature .ico{margin:0}.feature h3{margin:0 0 4px;font-size:1.08rem;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:.94rem}
+.formats{background:var(--navy);color:#fff}.formats .section-head h2{color:#fff}.formats .section-head p{color:#c6d0dc}.format-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.format{padding:23px;border:1px solid rgba(255,255,255,.18);border-radius:17px;background:rgba(255,255,255,.06)}.format b{font-size:1.08rem;display:block;margin-bottom:8px}.format span{color:#c6d0dc;font-size:.9rem}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.value{padding:28px 26px;border-radius:18px;background:#fff;border:1px solid var(--line)}.value .ico{margin-bottom:16px}.value h3{margin:0 0 8px;color:var(--navy)}.value p{margin:0;color:var(--muted)}
+.extra{background:#f8fafc}.extra-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.extra-card{background:white;padding:22px;border-radius:16px;border:1px solid var(--line)}.extra-card h3{margin:0 0 8px;font-size:1rem;color:var(--navy)}.extra-card p{font-size:.9rem;color:var(--muted);margin:0}
+.clients{text-align:center}.client-intro{max-width:680px;margin:0 auto 35px;color:var(--muted)}.client-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;align-items:center}.logo-box{height:82px;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;color:#536174;font-weight:800;letter-spacing:-.03em;background:#fff}.logo-box:nth-child(3n){color:#315a78}.logo-box:nth-child(4n){color:#e64b19}.client-note{font-size:.82rem;color:#8a95a4;margin-top:16px}
+.cta{padding:0 0 90px}.cta-panel{background:linear-gradient(120deg,#17243b,#294b67);border-radius:28px;padding:54px;display:flex;align-items:center;justify-content:space-between;gap:30px;color:white}.cta-panel h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 12px}.cta-panel p{color:#d0d9e3;margin:0;max-width:580px}.cta-panel .btn{white-space:nowrap}
+footer{background:#111b2c;color:#d1d9e3;padding:42px 0 24px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer-brand{color:#fff;font-size:1.3rem;font-weight:850}.footer-grid p,.footer-grid a{font-size:.9rem;color:#aeb9c7}.footer-grid h4{color:#fff;margin:0 0 12px}.footer-links{display:grid;gap:8px}.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;font-size:.78rem;color:#8997a8;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:900px){nav{gap:15px}.hero-grid,.split{grid-template-columns:1fr;gap:35px}.hero-photo img{height:380px}.area-grid{grid-template-columns:repeat(2,1fr)}.format-grid{grid-template-columns:repeat(2,1fr)}.extra-grid{grid-template-columns:repeat(2,1fr)}.client-logos{grid-template-columns:repeat(3,1fr)}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:68px;background:#fff;padding:18px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav.open nav{display:flex}.nav nav .btn{text-align:center}.hero{padding:55px 0}.hero h1{font-size:3.05rem}.hero p{font-size:1.05rem}.hero-photo img{height:310px}.photo-tag{left:12px;bottom:12px}.stats-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}.stat strong{font-size:1.9rem}section{padding:64px 0}.area-grid,.value-grid{grid-template-columns:1fr}.area{min-height:0}.split img{height:300px}.format-grid,.extra-grid{grid-template-columns:1fr 1fr}.client-logos{grid-template-columns:repeat(2,1fr)}.cta-panel{padding:30px 24px}.footer-grid{grid-template-columns:1fr;gap:22px}.copyright{flex-direction:column}}
+
+
+.quick-links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}.quick-links a{padding:9px 14px;border:1px solid #e4e9ef;border-radius:999px;color:#315a78;font-weight:750;font-size:.88rem}.quick-links a:hover{border-color:#e64b19;color:#e64b19}.filters{display:grid;gap:18px;margin-bottom:28px}.filters input{width:100%;padding:16px 18px;border:1px solid #d9e0e8;border-radius:13px;font:inherit;font-size:1rem}.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{border:1px solid #d9e0e8;background:#fff;color:#435168;border-radius:999px;padding:9px 15px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}.chip.active,.chip:hover{background:#17243b;color:#fff;border-color:#17243b}.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.course{border:1px solid #e4e9ef;border-radius:18px;padding:23px;background:white;min-height:230px}.course[hidden]{display:none}.course-kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;font-weight:850;color:#e64b19}.course h3{color:#17243b;margin:12px 0 8px}.course p{color:#657286;font-size:.94rem;margin:0 0 16px}.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:.75rem;background:#f3f6f8;border-radius:999px;padding:5px 9px;color:#536174}.catalog-note,.no-results{color:#778396;font-size:.86rem;margin-top:22px}.no-results a{color:#e64b19;text-decoration:underline}@media(max-width:850px){.course-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.course-grid{grid-template-columns:1fr}}
+
+</style><meta property="og:title" content="Catálogo de formación IT | Pronoide">
+<meta property="og:site_name" content="Pronoide Formación">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.pronoide.com/catalogo.html"><link rel="stylesheet" href="assets/catalogo.css"></head><body>
+<header><div class="container nav" id="nav">
+<a class="brand" href="index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>pronoide<small>formación</small></span></a>
+<button class="menu" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+<nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="conocimiento.html">Ideas y recursos</a><a class="btn" href="index.html#contacto">Hablemos</a></nav>
+</div></header>
+
+<main>
+<section class="hero" style="padding:66px 0 54px"><div class="container">
+<div class="eyebrow">Catálogo de formación</div><h1 style="max-width:900px">Encuentra la formación que <span>tu equipo necesita.</span></h1>
+<p>Explora nuestras áreas de especialización y tecnologías. Diseñamos cursos a medida según el nivel, los objetivos y el contexto de cada organización.</p>
+<div class="actions"><a class="btn" href="index.html#contacto">Solicitar propuesta →</a><a class="btn outline" href="#areas">Ver áreas formativas</a></div>
+</div></section>
+<section class="stats"><div class="container stats-grid"><div class="stat"><strong>150+</strong><span>cursos en el catálogo</span></div><div class="stat"><strong>20+</strong><span>años de experiencia</span></div><div class="stat"><strong>4.000+</strong><span>cursos realizados</span></div><div class="stat"><strong>120.000+</strong><span>horas impartidas</span></div></div></section>
+<section id="areas"><div class="container">
+<div class="section-head"><div class="eyebrow">Explora por especialidad</div><h2>Un catálogo tecnológico amplio y adaptable.</h2><p>Busca por tecnología o explora por área. Si no encuentras exactamente lo que necesitas, podemos preparar una propuesta específica.</p></div>
+<form class="buscador" id="buscador" role="search" data-indice="datos/buscador.json">
+  <input type="search" name="q" placeholder="Buscar curso o tecnología (p. ej. Angular, Kubernetes, accesibilidad…)" aria-label="Buscar cursos" autocomplete="off">
+  <div class="filtros">
+    <label>Área<select name="area"><option value="">Todas las áreas</option><option value="NFR">.NET Framework</option><option value="ACS">Accesibilidad</option><option value="ATD">Análisis y Tratamiento del Dato</option><option value="AVE">Análisis, Visualización y Exploración de Datos</option><option value="BDT">Bases de Datos</option><option value="BDN">Big Data y NoSQL</option><option value="CBS">Ciberseguridad</option><option value="DAM">Desarrollo de Aplicaciones Móviles</option><option value="DRA">Desarrollo Rápido de Aplicaciones</option><option value="DCH">DevOps, Cloud y Herramientas XaaS</option><option value="FDJ">Frameworks de Desarrollo Java</option><option value="HCK">Hackathon</option><option value="HDP">Herramientas para el Desarrollo, Pruebas y Gestión de Proyectos</option><option value="IBI">Informes y Business Intelligence</option><option value="IAT">Inteligencia Artificial</option><option value="MAD">Metodologías de Análisis y Diseño</option><option value="MGP">Metodologías para Gestión de Proyectos</option><option value="OTL">Otros Lenguajes y Tendencias</option><option value="PWS">Power Skills</option><option value="SAP">Servidores de Aplicaciones</option><option value="SOP">Sistemas Operativos</option><option value="SPR">Spring</option><option value="TCC">Tecnología C y C++</option><option value="TJJ">Tecnología Java y Java EE</option><option value="TWB">Tecnología Web</option><option value="XWS">XML, Web Services y SOA</option></select></label>
+    <label>Perfil<select name="perfil"><option value="">Todos los perfiles</option><option value="Usuario">Usuario</option><option value="Básico">Básico</option><option value="Intermedio">Intermedio</option><option value="Avanzado">Avanzado</option><option value="Experto">Experto</option></select></label>
+    <label>Duración<select name="duracion"><option value="">Cualquier duración</option><option value="hasta-12">Hasta 12 horas</option><option value="13-20">De 13 a 20 horas</option><option value="21-30">De 21 a 30 horas</option><option value="mas-30">Más de 30 horas</option></select></label>
+    <button type="reset" hidden>Limpiar filtros</button>
+  </div>
+</form>
+<p class="contador" id="contador" aria-live="polite"></p>
+<div class="course-cards" id="resultados" hidden></div>
+<p class="no-results" id="sin-resultados" hidden>No encontramos cursos con esos criterios. <a id="enlace-consulta" href="solicitar-formacion.html">Cuéntanos qué buscas</a> y preparamos una propuesta a medida.</p>
+<div id="areas-lista"><div class="area-cards"><a class="area-card" href="categorias/net-framework/">
+  <img src="logos/categoria-nfr-42e47d87.png" alt="" width="250" height="250" loading="lazy">
+  <span><span class="code">NFR</span><h3>.NET Framework</h3><p>3 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/accesibilidad/">
+  <img src="logos/categoria-acs-b88e617b.png" alt="" width="667" height="667" loading="lazy">
+  <span><span class="code">ACS</span><h3>Accesibilidad</h3><p>4 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/analisis-y-tratamiento-del-dato/">
+  <img src="logos/categoria-atd-e275f55a.png" alt="" width="472" height="396" loading="lazy">
+  <span><span class="code">ATD</span><h3>Análisis y Tratamiento del Dato</h3><p>13 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/analisis-visualizacion-y-exploracion-de-datos/">
+  <img src="logos/categoria-ave-0a2c067b.jpg" alt="" width="298" height="250" loading="lazy">
+  <span><span class="code">AVE</span><h3>Análisis, Visualización y Exploración de Datos</h3><p>7 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/bases-de-datos/">
+  <img src="logos/categoria-bdt-60de6948.png" alt="" width="180" height="250" loading="lazy">
+  <span><span class="code">BDT</span><h3>Bases de Datos</h3><p>5 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/big-data-y-nosql/">
+  <img src="logos/categoria-bdn-ae22bc67.jpg" alt="" width="192" height="250" loading="lazy">
+  <span><span class="code">BDN</span><h3>Big Data y NoSQL</h3><p>9 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/ciberseguridad/">
+  <img src="logos/categoria-cbs-4502a361.png" alt="" width="212" height="250" loading="lazy">
+  <span><span class="code">CBS</span><h3>Ciberseguridad</h3><p>3 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/desarrollo-de-aplicaciones-moviles/">
+  <img src="logos/categoria-dam-d072eeab.png" alt="" width="250" height="250" loading="lazy">
+  <span><span class="code">DAM</span><h3>Desarrollo de Aplicaciones Móviles</h3><p>9 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/desarrollo-rapido-de-aplicaciones/">
+  <img src="logos/categoria-dra-2150755e.png" alt="" width="100" height="110" loading="lazy">
+  <span><span class="code">DRA</span><h3>Desarrollo Rápido de Aplicaciones</h3><p>7 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/devops-cloud-y-herramientas-xaas/">
+  <img src="logos/categoria-dch-edbb3d72.png" alt="" width="278" height="250" loading="lazy">
+  <span><span class="code">DCH</span><h3>DevOps, Cloud y Herramientas XaaS</h3><p>12 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/frameworks-de-desarrollo-java/">
+  <img src="logos/categoria-fdj-2b1961fa.jpg" alt="" width="265" height="250" loading="lazy">
+  <span><span class="code">FDJ</span><h3>Frameworks de Desarrollo Java</h3><p>4 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/hackathon/">
+  <img src="logos/categoria-hck-6511abdf.png" alt="" width="2000" height="1899" loading="lazy">
+  <span><span class="code">HCK</span><h3>Hackathon</h3><p>1 curso</p></span>
+</a>
+<a class="area-card" href="categorias/herramientas-para-el-desarrollo-pruebas-y-gestion-de-proyectos/">
+  <img src="logos/categoria-hdp-3e19df87.jpg" alt="" width="290" height="250" loading="lazy">
+  <span><span class="code">HDP</span><h3>Herramientas para el Desarrollo, Pruebas y Gestión de Proyectos</h3><p>19 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/informes-y-business-intelligence/">
+  <img src="logos/categoria-ibi-7d339f37.png" alt="" width="273" height="250" loading="lazy">
+  <span><span class="code">IBI</span><h3>Informes y Business Intelligence</h3><p>2 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/inteligencia-artificial/">
+  <img src="logos/categoria-iat-51502f5c.png" alt="" width="390" height="563" loading="lazy">
+  <span><span class="code">IAT</span><h3>Inteligencia Artificial</h3><p>26 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/metodologias-de-analisis-y-diseno/">
+  <img src="logos/categoria-mad-781841bd.jpg" alt="" width="224" height="250" loading="lazy">
+  <span><span class="code">MAD</span><h3>Metodologías de Análisis y Diseño</h3><p>7 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/metodologias-para-gestion-de-proyectos/">
+  <img src="logos/categoria-mgp-8daddb73.png" alt="" width="286" height="250" loading="lazy">
+  <span><span class="code">MGP</span><h3>Metodologías para Gestión de Proyectos</h3><p>1 curso</p></span>
+</a>
+<a class="area-card" href="categorias/otros-lenguajes-y-tendencias/">
+  <img src="logos/categoria-otl-77899e3f.png" alt="" width="261" height="250" loading="lazy">
+  <span><span class="code">OTL</span><h3>Otros Lenguajes y Tendencias</h3><p>3 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/power-skills/">
+  <img src="logos/categoria-pws-3feb39b7.png" alt="" width="1218" height="2000" loading="lazy">
+  <span><span class="code">PWS</span><h3>Power Skills</h3><p>8 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/servidores-de-aplicaciones/">
+  <img src="logos/categoria-sap-37d30c4f.png" alt="" width="248" height="250" loading="lazy">
+  <span><span class="code">SAP</span><h3>Servidores de Aplicaciones</h3><p>5 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/sistemas-operativos/">
+  <img src="logos/categoria-sop-6240ec8d.png" alt="" width="250" height="250" loading="lazy">
+  <span><span class="code">SOP</span><h3>Sistemas Operativos</h3><p>5 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/spring/">
+  <img src="logos/categoria-spr-d3afed74.png" alt="" width="239" height="250" loading="lazy">
+  <span><span class="code">SPR</span><h3>Spring</h3><p>9 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/tecnologia-c-y-c/">
+  <img src="logos/categoria-tcc-0da4bacb.png" alt="" width="156" height="250" loading="lazy">
+  <span><span class="code">TCC</span><h3>Tecnología C y C++</h3><p>4 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/tecnologia-java-y-java-ee/">
+  <img src="logos/categoria-tjj-0a2b0eaa.png" alt="" width="204" height="250" loading="lazy">
+  <span><span class="code">TJJ</span><h3>Tecnología Java y Java EE</h3><p>4 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/tecnologia-web/">
+  <img src="logos/categoria-twb-bcccb08c.png" alt="" width="285" height="250" loading="lazy">
+  <span><span class="code">TWB</span><h3>Tecnología Web</h3><p>14 cursos</p></span>
+</a>
+<a class="area-card" href="categorias/xml-web-services-y-soa/">
+  <img src="logos/categoria-xws-681162b8.jpg" alt="" width="191" height="250" loading="lazy">
+  <span><span class="code">XWS</span><h3>XML, Web Services y SOA</h3><p>4 cursos</p></span>
+</a></div></div>
+<p class="catalog-note">Los temarios, versiones, duración y disponibilidad se concretan en cada propuesta formativa.</p>
+</div></section>
+<section class="formats"><div class="container"><div class="section-head"><div class="eyebrow">Diseñado para tu organización</div><h2>Un mismo objetivo, distintas formas de aprender.</h2><p>Adaptamos el formato a los equipos, los tiempos y la profundidad que requiere cada proyecto.</p></div><div class="format-grid"><div class="format"><b>Presencial</b><span>Práctica compartida y trabajo en equipo.</span></div><div class="format"><b>Online en directo</b><span>Interacción y acompañamiento remoto.</span></div><div class="format"><b>One to One</b><span>Sesiones individuales y personalizadas.</span></div><div class="format"><b>Programas a medida</b><span>Itinerarios, talleres y workshops.</span></div></div></div></section>
+<section><div class="container"><div class="cta-panel"><div><div class="eyebrow" style="color:#ff9c79">¿No encuentras el curso?</div><h2>Cuéntanos qué necesita aprender tu equipo.</h2><p>Analizamos objetivos, nivel y contexto para proponerte un curso o itinerario formativo ajustado.</p></div><a class="btn" href="solicitar-formacion.html">Solicitar propuesta →</a></div></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+<div><div class="footer-brand">pronoide formación</div><p>Formación por profesionales para profesionales del mundo tecnológico.<br>Más conocimiento en tu empresa.</p></div>
+<div><h4>Contacto</h4><div class="footer-links"><a href="mailto:info@pronoide.com">info@pronoide.com</a><a href="tel:+34910513058">+34 91 051 30 58</a><span>Madrid, España</span></div></div>
+<div><h4>Explora</h4><div class="footer-links"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="conocimiento.html">Ideas y recursos</a></div></div>
+</div><div class="copyright"><span>© 2026 Pronoide Formación S.L. Todos los derechos reservados.</span><span>Privacidad · Aviso legal · Cookies</span></div></div></footer>
+<script type="module" src="assets/buscador.js"></script></body></html>
