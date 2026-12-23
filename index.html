@@ -1,1312 +1,178 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-161887876-1"></script>
-
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv="Content-Type" content="text/html">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="Pronoide es una empresa formada por profesionales con amplia experiencia en desarrollo y formación. Ayudamos a otros profesionales de otras empresas, en la importante tarea de formar en el cambiante mundo de la informática, siendo nuestras principales áreas de especialización: Java, Spring, HTML5, CSS3, JavaScript, NodeJS, Android, iPhone, Nube, NoSQL, DevOps, scrum, CMS, servidores de aplicaciones, bases de datos, Linux y Virtualización.">
-  <meta name="author" content="Pronoide, Fernando Redondo Ramírez">
-
-  <link rel="icon" href="img/logo/PRONOIDE_GLOBES_only.png">
-  <link type="text/css" rel="stylesheet" href="./cookies/cookies.css">
-
-
-  <title>Pronoide, formación por y para profesionales del mundo tecnológico.</title>
-
-  <!-- CSS -->
-  <link href="lib/bootstrap-3.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="lib/bootstrap-3.2.0/dist/css/bootstrap-theme.min.css" rel="stylesheet">
-  <link href="css/default.css" rel="stylesheet">
-  <link href="css/index.css" rel="stylesheet">
-  <link href="css/animation.css" rel="stylesheet">
-
-  <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-  <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
-  <!-- Bootstrap core JavaScript
-    ================================================== -->
-  <!-- Placed at the end of the document so the pages load faster -->
-  <!-- <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> -->
-  <script defer src="lib/bootstrap-3.2.0/dist/js/bootstrap.min.js"></script>
-  <script defer src="lib/jquery.easing.1.3/jquery.easing.1.3.min.js" type="text/javascript"></script>
-
-  <!-- <script src="./js/cookietoolmanager/nuestrascookies.js"></script> -->
-  <script defer src="js/carrusel.js"></script>
-
-</head>
-
-<body data-spy="scroll" data-target=".navbar">
-  <!-- <button type="button" id="aceptarCookies0">Aceptar Cookies 0</button>
-  <button type="button" id="aceptarCookies1">Aceptar Cookies 1</button> -->
-
-  <nav class="navbar navbar-fixed-top navbar-default" role="navigation">
-    <div class="container">
-      <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-          <span class="sr-only">Navegación</span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-        </button>
-        <div class="logo">
-          <a class="logo" href="index.html"><img src="img/logo/pronoide-1-100.png" alt="Logo Pronoide" /></a>
-        </div>
-      </div>
-      <div class="collapse navbar-collapse navbar-right">
-        <ul class="nav navbar-nav">
-          <!--li><a href="#que-hacemos">¿Qué?</a></li>
-            <li><a href="#como-lo-hacemos">¿Cómo?</a></li>
-            <li><a href="#donde-estamos">¿Dónde?</a></li>
-            <li><a href="#a-donde-vamos">Futuro</a></li>
-            <li><a href="#quienes-somos">¿Quienes?</a></li-->
-          <li><a href="#que-impartimos">Catálogo</a></li>
-          <li><a href="#servicios-pronoide">Servicios</a></li>
-          <!-- <li><a href="equipo.html">Equipo</a></li> -->
-          <!--<li><a href="#nuestro-ideario">Ideario</a></li>-->
-          <!-- <li><a href="calendario.html">Calendario</a></li> -->
-          <li><a href="http://blog.pronoide.es/">Artículos</a></li>
-          <li><a href="https://campus.pronoide.com/">Campus Virtual</a></li>
-          <li><a href="#trabajo">Trabajo</a></li>
-          <li><a href="#nosotros">Nosotros</a></li>
-          <!--li><a href="#cursos-de-verano">SummerCamps</a></li-->
-          <li><a href="#contacto">Contacto</a></li>
-          <li><a href="./en/">English</a></li>
-        </ul>
-      </div>
-      <!--/.nav-collapse -->
-    </div>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Formación IT para empresas. Tecnología, inteligencia artificial, datos, cloud, DevOps, ciberseguridad y Power Skills. Formación práctica, flexible y personalizada.">
+<meta name="theme-color" content="#17243b">
+<title>Pronoide Formación | Más conocimiento en tu empresa</title>
+<style>
+:root{--navy:#17243b;--blue:#315a78;--orange:#e64b19;--ink:#263449;--muted:#657286;--paper:#fff;--soft:#f4f7fa;--line:#e4e9ef;--radius:22px;--shadow:0 18px 55px rgba(23,36,59,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(228,233,239,.85)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:1.38rem;letter-spacing:-.06em;color:var(--navy)}.brandmark{display:flex;align-items:center}.brandmark i{display:block;width:29px;height:38px;border-radius:50%;margin-right:-7px;border:2px solid white;background:var(--navy)}.brandmark i:nth-child(2){background:#315a78}.brandmark i:nth-child(3){background:var(--orange)}.brand small{font-size:.66rem;display:block;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:-4px}
+nav{display:flex;align-items:center;gap:27px;font-size:.91rem;font-weight:650;color:#3e4b5e}nav a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:var(--orange);color:#fff;font-weight:750;border:1px solid var(--orange);transition:.2s}.btn:hover{background:#c83e13;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--navy);border-color:#cbd4df}.btn.outline:hover{border-color:var(--orange);color:var(--orange)}.menu{display:none;border:0;background:none;font-size:1.6rem;color:var(--navy)}
+.hero{padding:82px 0 74px;background:radial-gradient(circle at 85% 20%,#fce9e1 0,transparent 28%),linear-gradient(180deg,#fbfcfd,#fff)}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:58px;align-items:center}.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:850}.hero h1{font-size:clamp(2.8rem,5.5vw,5.25rem);line-height:1.02;letter-spacing:-.065em;color:var(--navy);margin:18px 0 22px}.hero h1 span{color:var(--orange)}.hero p{font-size:1.18rem;line-height:1.7;color:#5b687a;max-width:590px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{font-size:.85rem;color:var(--muted);margin-top:18px}.hero-photo{position:relative}.hero-photo img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}.photo-tag{position:absolute;bottom:22px;left:-24px;background:#fff;padding:18px 22px;border-radius:16px;box-shadow:var(--shadow);max-width:235px}.photo-tag strong{display:block;color:var(--navy);font-size:1.08rem}.photo-tag span{font-size:.83rem;color:var(--muted)}
+.stats{padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{text-align:center}.stat strong{display:block;font-size:2.35rem;letter-spacing:-.05em;color:var(--navy);line-height:1.1}.stat span{font-size:.9rem;color:var(--muted)}
+section{padding:88px 0}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;letter-spacing:-.055em;color:var(--navy);margin:12px 0 14px}.section-head p{color:var(--muted);font-size:1.08rem;margin:0}.areas{background:var(--soft)}.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.area{background:#fff;border:1px solid var(--line);padding:26px;border-radius:18px;min-height:190px;transition:.2s}.area:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2c2b1}.ico{width:44px;height:44px;border-radius:13px;background:#fff0eb;color:var(--orange);display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px}.area h3{margin:0 0 7px;color:var(--navy);font-size:1.12rem}.area p{margin:0;color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split img{width:100%;height:440px;object-fit:cover;border-radius:24px}.feature-list{display:grid;gap:22px;margin-top:30px}.feature{display:grid;grid-template-columns:42px 1fr;gap:15px}.feature .ico{margin:0}.feature h3{margin:0 0 4px;font-size:1.08rem;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:.94rem}
+.formats{background:var(--navy);color:#fff}.formats .section-head h2{color:#fff}.formats .section-head p{color:#c6d0dc}.format-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.format{padding:23px;border:1px solid rgba(255,255,255,.18);border-radius:17px;background:rgba(255,255,255,.06)}.format b{font-size:1.08rem;display:block;margin-bottom:8px}.format span{color:#c6d0dc;font-size:.9rem}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.value{padding:28px 26px;border-radius:18px;background:#fff;border:1px solid var(--line)}.value .ico{margin-bottom:16px}.value h3{margin:0 0 8px;color:var(--navy)}.value p{margin:0;color:var(--muted)}
+.extra{background:#f8fafc}.extra-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.extra-card{background:white;padding:22px;border-radius:16px;border:1px solid var(--line)}.extra-card h3{margin:0 0 8px;font-size:1rem;color:var(--navy)}.extra-card p{font-size:.9rem;color:var(--muted);margin:0}
+.clients{text-align:center}.client-intro{max-width:680px;margin:0 auto 35px;color:var(--muted)}.client-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;align-items:center}.logo-box{height:82px;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;color:#536174;font-weight:800;letter-spacing:-.03em;background:#fff}.logo-box:nth-child(3n){color:#315a78}.logo-box:nth-child(4n){color:#e64b19}.client-note{font-size:.82rem;color:#8a95a4;margin-top:16px}
+.cta{padding:0 0 90px}.cta-panel{background:linear-gradient(120deg,#17243b,#294b67);border-radius:28px;padding:54px;display:flex;align-items:center;justify-content:space-between;gap:30px;color:white}.cta-panel h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 12px}.cta-panel p{color:#d0d9e3;margin:0;max-width:580px}.cta-panel .btn{white-space:nowrap}
+footer{background:#111b2c;color:#d1d9e3;padding:42px 0 24px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer-brand{color:#fff;font-size:1.3rem;font-weight:850}.footer-grid p,.footer-grid a{font-size:.9rem;color:#aeb9c7}.footer-grid h4{color:#fff;margin:0 0 12px}.footer-links{display:grid;gap:8px}.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;font-size:.78rem;color:#8997a8;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:900px){nav{gap:15px}.hero-grid,.split{grid-template-columns:1fr;gap:35px}.hero-photo img{height:380px}.area-grid{grid-template-columns:repeat(2,1fr)}.format-grid{grid-template-columns:repeat(2,1fr)}.extra-grid{grid-template-columns:repeat(2,1fr)}.client-logos{grid-template-columns:repeat(3,1fr)}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:68px;background:#fff;padding:18px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav.open nav{display:flex}.nav nav .btn{text-align:center}.hero{padding:55px 0}.hero h1{font-size:3.05rem}.hero p{font-size:1.05rem}.hero-photo img{height:310px}.photo-tag{left:12px;bottom:12px}.stats-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}.stat strong{font-size:1.9rem}section{padding:64px 0}.area-grid,.value-grid{grid-template-columns:1fr}.area{min-height:0}.split img{height:300px}.format-grid,.extra-grid{grid-template-columns:1fr 1fr}.client-logos{grid-template-columns:repeat(2,1fr)}.cta-panel{padding:30px 24px}.footer-grid{grid-template-columns:1fr;gap:22px}.copyright{flex-direction:column}}
+</style>
+<meta property="og:title" content="Pronoide Formación | Más conocimiento en tu empresa">
+<meta property="og:site_name" content="Pronoide Formación">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Pronoide Formación","url":"https://www.pronoide.com/","email":"info@pronoide.com","telephone":"+34 91 051 30 58","address":{"@type":"PostalAddress","streetAddress":"Paseo de los Sauces nº 12, 9 dcha","postalCode":"28668","addressLocality":"Boadilla del Monte","addressRegion":"Madrid","addressCountry":"ES"}}</script></head>
+<body>
+<header>
+ <div class="container nav" id="nav">
+  <a class="brand" href="#inicio" aria-label="Pronoide Formación, inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>pronoide<small>formación</small></span></a>
+  <button class="menu" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <nav aria-label="Navegación principal">
+   <a href="catalogo.html">Catálogo</a><a href="#metodologia">Cómo trabajamos</a><a href="equipo.html">Formadores</a><a href="conocimiento.html">Ideas y recursos</a><a href="#clientes">Clientes</a><a class="btn" href="#contacto">Hablemos</a>
   </nav>
-
-  <!-- que-impartimos -->
-  <section id="que-impartimos" class="container dark">
-    <h1>¿Qué formación impartimos?</h1>
-    <!--banner cursos-->
-    <p>Cursos más demandados</p>
-
-    <div class="banner-container">
-      <button type="button" class="prev prev-course btn btn-prev-panel-curso">&#10094;</button>
-      <div>
-        <!--Devops, Docker, Kubernetes, Python, Elasticsearch, Big Data, Spark y Hadoop, Machine Learning, AWS, Azure, Openshift. Y Spring boot / cloud y scrum-->
-        <!--Diapositiva 1-->
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550797451/OTL-020+Python+y+utilidades">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/python.png" alt="Curso de Python" />
-                <h2 style="color: #E04000;">Python Avanzado<h2>
-                    <h3>Más de 50 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/63406120/BDN-010+Fundamentos+de+Big+Data">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/bigdata.png" alt="Curso de Big Data" />
-                <h2 style="color: #E04000;">Big Data</h2>
-                <h3>Más de 40 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/63406137/BDN-070+Machine+Learning">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/machinelearning.png" alt="Curso de Machine Learning" />
-                <h2 style="color: #E04000;">Machine Learning</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/776929286/TWB-170+React">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/react.png" alt="Curso de React" />
-                <h2 style="color: #E04000;">React</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/632651821/TWB-220+Vue.js">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/vue.png" alt="Curso de VUE" />
-                <h2 style="color: #E04000;">VUE.js</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/719454218/DCH-070+AWS+Fundamentos+t+cnicos">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/aws.png" alt="Curso de Amazon Web Services" />
-                <h2 style="color: #E04000;">Amazon Web Services<h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/774111233/MAD-060+Patrones+de+Arquitectura">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/patrones.png" alt="Curso de Patrones de arquitectura" />
-                <h2 style="color: #E04000;">Patrones de arquitectura</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/629571610/SPR-050+Spring+Boot">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/springboot.png" alt="Curso de Spring Boot" />
-                <h2 style="color: #E04000;">Spring Boot<h2>
-                    <h3>Más de 60 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/629735454/SPR-060+Spring+Cloud">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/springcloud.png" alt="Curso de Spring Cloud" />
-                <h2 style="color: #E04000;">Spring Cloud<h2>
-                    <h3>Más de 60 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/63406130/BDN-050+Hadoop">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/hadoop.png" alt="Curso de Hadoop" />
-                <h2 style="color: #E04000;">Hadoop</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/776896522/BDN-080+Spark">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/spark.png" alt="Curso de Spark" />
-                <h2 style="color: #E04000;">Spark<h2>
-                    <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/62226505/TWB-200+Programaci+n+Web+Segura+OWASP">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/owasp.png" alt="Curso de Seguridad Web" />
-                <h2 style="color: #E04000;">Seguridad Web</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/775749655/DCH-100+Conceptos+b+sicos+de+Azure">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/azure.png" alt="Curso de Azure" />
-                <h2 style="color: #E04000;">Azure</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/64290892/DCH-020+Docker">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/docker.png" alt="Curso de Docker" />
-                <h2 style="color: #E04000;">Docker</h2>
-                <h3>Más de 50 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/681050134/DCH-060+Kubernetes">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/kubernetes.png" alt="Curso de Kubernetes" />
-                <h2 style="color: #E04000;">Kubernetes</h2>
-                <h3>Más de 30 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1057390600/DCH-140+Fundamentos+DevOps">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/devops.png" alt="Curso de DevOps" />
-                <h2 style="color: #E04000;">DevOps</h2>
-                <h3>Más de 30 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/63406114/BDN-030+Elasticsearch">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/elasticsearch.png" alt="Curso de Elasticsearch" />
-                <h2 style="color: #E04000;">Elasticsearch</h2>
-                <h3>Más de 20 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/856850442/BDN-035+Kibana">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/kibana.png" alt="Curso de Kibana" />
-                <h2 style="color: #E04000;">Kibana</h2>
-                <h3>Más de 10 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <div class="panel-curso col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550731830/MGP-010+Scrum">
-            <div class="panel panel-default course">
-              <div class="panel-body">
-                <img src="img/banner/cursos/scrum.png" alt="Curso de Scrum" />
-                <h2 style="color: #E04000;">Scrum</h2>
-                <h3>Más de 40 cursos impartidos</h3>
-              </div>
-            </div>
-          </a>
-        </div>
-
-      </div>
-      <button type="button" class="next next-course btn btn-next-panel-curso">&#10095;</button>
-    </div>
-    <!--cierre container-->
-  </section>
-
-  <!-- <section class="container newsletter">  
-   
-   <div class="modal fade bs-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
-      <div class="modal-dialog modal-lg">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h2 class="modal-title">¡Hola, bienvenid@ a nuestra newsletter!</h2> 
-        </div>
-      <div id="revue-embed" class="modal-body">
-      <form class="form-horizontal" action="https://www.getrevue.co/profile/pronoide/add_subscriber" method="post" id="revue-form" name="revue-form"  target="_blank">
-      <div class="revue-form-group form-group">
-        <label class="control-label col-sm-3" for="member_email">Email</label>
-        <div class="col-sm-9">
-        <input class="revue-form-field form-control" type="email" name="member[email]" id="member_email">
-      </div>
-      </div>
-      <div class="revue-form-group form-group">
-        <label class="control-label col-sm-3" for="member_first_name">Nombre</label>
-        <div class="col-sm-9">
-        <input class="revue-form-field form-control" type="text" name="member[first_name]" id="member_first_name">
-      </div>
-      </div>
-      <br/>
-      <div class="revue-form-actions col-sm-offset-4 col-sm-4" >
-        <input type="submit" class="btn btn-suscribe" value="Suscribirme" name="member[subscribe]" id="member_submit">
-      </div>
-      </form>
-    </div>
-    <div class="modal-footer">
-    <div class="revue-form-footer">Al suscribirte aceptas los <a target="_blank" href="https://www.getrevue.co/terms">Términos de uso</a> y <a target="_blank" href="https://www.getrevue.co/privacy">Política de privacidad</a> de Revue’s.</div>
-    </div>
-    </div>
-    </div>
-    </div>
-
-    <div class="bg-lineas-diagonales btn-container">
-    <button class="btn btn-newsletter" data-toggle="modal" data-target=".bs-example-modal-lg">Suscríbete a la newsletter</button>
-    </div>
-    </section> -->
-
-  <section id="que-impartimos" class="container dark">
-    <p>Pulsa en cada área para más detalles de los cursos o <br /><br />
-      <a download="Listado de cursos 2025" href="courses\Pronoide. listado de areas y cursos 2025.pdf"
-        style="text-decoration: none;"><img src="img/courses/news.png" alt="Catálogo" />
-        Descarga el catálogo </a>
-      <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1102315529/TRS+Tarifas+Servicios+de+Formaci+n"
-        style="text-decoration: none;"><img src="img/courses/money.png" alt="Tarifas" />
-        Consulta nuestras tarifas </a>
-      <a href="calendario.html" style="text-decoration: none;"><img src="img/courses/calendario.png" alt="Calendario" />
-        Ver calendario de cursos planificados </a>
-    </p>
-
-    <div class="row">
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=63897614">Java (JSE y JEE)</a>
-            </h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=63897614">
-              <img src="img/icons/128/java-bis.png" alt="Java (JSE y JEE)" />
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/display/CAT/%5BFDJ%5D+Frameworks+de+Desarrollo+Java">Frameworks
-                Java</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BFDJ%5D+Frameworks+de+Desarrollo+Java"><img
-                src="img/icons/128/java-bis-frameworks.png" alt="Frameworks Java" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550928502/SPR+Spring">Spring</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/spring.png" alt="Spring" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=62226454">Desarrollo Web</a>
-            </h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=62226454">
-              <img src="img/icons/128/web.png" alt="Desarrollo Web" />
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550731837/NFR+.NET+Framework">.Net</a>
-            </h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/microsoft.net.png" alt=".Net" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550830176/TCC+Tecnolog+a+C+y+C+">C y
-                C++<a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/c-c++_bis.png" alt="C y C++" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550699092/OTL+Otros+Lenguajes+y+Tendencias">Últimas
-                tendencias</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/trend.png" alt="Últimas tendencias" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=63406117">Desarrollo
-                Móviles</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=63406117">
-              <img src="img/icons/128/smartphones.png" alt="Desarrollo Móviles" />
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BBDN%5D+Big+Data+y+NoSql">Big Data y
-                NoSql</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BBDN%5D+Big+Data+y+NoSql">
-              <img src="img/icons/128/cloud-bigdata-bis.png" alt="Big Data y NoSql" />
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/display/CAT/%5BDCH%5D++Devops%2C+Cloud+y+Herramientas+XaaS">DevOps
-                y Cloud</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BDCH%5D++Devops%2C+Cloud+y+Herramientas+XaaS"><img
-                src="img/icons/128/cloud-whels.png" alt="DevOps y Cloud" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550928527/XWS+XML+Web+Services+y+SOA">XML,
-                Web Services y SOA</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/cloud-arrows.png" alt="XML, Web Services y SOA" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=64290904">Desarrollo
-                rápido</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=64290904"><img
-                src="img/icons/128/train.png" alt="Desarrollo rápido" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=64782373">Herramientas</a>
-            </h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/pages/viewpage.action?pageId=64782373"><img
-                src="img/icons/128/tools.png" alt="Herramientas" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550993965/SAP+Servidores+Aplicaciones">Servidores
-                de Aplicaciones</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/server.png" alt="Servidores de Aplicaciones" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BBDT%5D+Bases+de+Datos">Bases de Datos</a>
-            </h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BBDT%5D+Bases+de+Datos"><img
-                src="img/icons/128/database.png" alt="Bases de Datos" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550895719/SOP+Sistemas+Operativos">Linux y
-                Virtualización</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/linux-bis.png" alt="Linux y virtualización" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550699058/MGP+Metodolog+as+para+Gesti+n+de+Proyectos">Gestión
-                de Proyectos</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/dossier.png" alt="Gestión de Proyectos" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/550928385/MAD+Metodolog+as+de+An+lisis+y+Dise+o">Análisis
-                y Diseño</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/design.png" alt="Análisis y Diseño" />
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BIBI%5D+Informes+y+Business+Intelligence">BI
-                e Informes</a></h2>
-          </div>
-          <div class="panel-body">
-            <a href="https://pronoide.atlassian.net/wiki/display/CAT/%5BIBI%5D+Informes+y+Business+Intelligence"><img
-                src="img/icons/128/report.png" alt="BI e Informes" /></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h2><a
-                href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/551026722/PGC+Portales+y+Gestores+de+Contenido">Portales
-                y CMS</a></h2>
-          </div>
-          <div class="panel-body">
-            <img src="img/icons/128/portlets.png" alt="Portales y CMS" />
-          </div>
-        </div>
-      </div>
-    </div>
-    <br />
-    <!--<br />-->
-    <!--<br />-->
-  </section><!-- /.container -->
-
-  <!-- seccion -->
-  <!-- <section id="trabajo" class="container">
-    <div class="row text-center  bg-lineas-diagonales">
-      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
-        <img src="img/banner/docker.png" alt="Imagen Docker" />
-        <br/>
-        <img src="img/banner/kubernetes.png" alt="Imagen Kubernetes" />
-      </div>
-      <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-      <h1>¿Eres DevOps?¿Te gusta la formación?</h1>
-      <h2>Buscamos profesor en plantilla para nuestro equipo.
-        Enseñarás y aprenderás sobre Docker, Kubernetes, Ansible, Aws, Azure… </h2>
-        <p>Más información <a href="https://www.pronoide.com/trabajo.html">aquí</a> </p>
-      </div>
-        <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
-          <img src="img/banner/aws.png" alt="Imagen AWS" />
-          <br/>
-          <img src="img/banner/azure.png" alt="Imagen Azure" />
-        </div>
-    </div>
-    <br/>
-    </section> -->
-  <!-- /sección -->
-
-  <!-- trabajo -->
-  <section id="trabajo" class="container">
-    <div class="row">
-      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-        <h1>¿Quieres trabajar con nosotros?</h1>
-        <br />
-        <div class="row text-center  bg-lineas-diagonales">
-          <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
-            <img src="img/banner/docker.png" alt="Imagen Docker" />
-            <br />
-            <img src="img/banner/kubernetes.png" alt="Imagen Kubernetes" />
-          </div>
-          <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-            <h1>¿Eres DevOps?¿Te gusta la formación?</h1>
-            <h2>Buscamos profesor en plantilla para nuestro equipo.
-              Enseñarás y aprenderás sobre Docker, Kubernetes, Ansible, Aws, Azure… </h2>
-            <p>Más información <a href="https://www.pronoide.com/trabajo.html">aquí</a> </p>
-          </div>
-          <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
-            <img src="img/banner/aws.png" alt="Imagen AWS" />
-            <br />
-            <img src="img/banner/azure.png" alt="Imagen Azure" />
-          </div>
-        </div>
-        <br />
-        <br />
-
-        <p>También buscamos otros formadores técnicos
-          (pincha en ellos para ver en detalle la oferta):</p>
-        <div class="row">
-          <div class="text-center col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <h2><a href="trabajo.html" class="work">Formador<br />Java y Spring</a></h2>
-              </div>
-              <div class="panel-body">
-                <p>Spring, Spring boot, Microservices,<br />Groovy, Gradle, Jenkins, Sonar, etc.</p>
-              </div>
-              <div class="panel-footer">
-                <a href="trabajo.html"><img src="img/icons/48/java-bis.png" alt="Java" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/spring.png" alt="Spring" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/jenkins.png" alt="Jenkins" /></a>
-              </div>
-            </div>
-          </div>
-          <div class="text-center col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <h2><a href="trabajo.html" class="work">Formador<br />Web y JavaScript</a></h2>
-              </div>
-              <div class="panel-body">
-                <p>TypeScript, Node, Angular, HTML,<br />CSS, Webpack, React, VUE, etc.</p>
-              </div>
-              <div class="panel-footer">
-                <a href="trabajo.html"><img src="img/icons/48/js.png" alt="Javascript" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/html5.png" alt="HTML5" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/css3.png" alt="CSS3" /></a>
-              </div>
-            </div>
-          </div>
-          <!-- <div class="text-center col-xs-12 col-sm-6 col-md-3 col-lg-3">
-    	          <div class="panel panel-default">
-    	            <div class="panel-heading">
-    	              <h2><a href="trabajo.html" class="work">Formador<br />DevOps</a></h2>
-    	            </div>
-    	            <div class="panel-body">
-    	               <p>Linux, Servidores Aplicaciones, Jenkins,<br/>Sonar, Docker, Kubernetes, OpenShift, etc.</p>
-    	            </div>
-                  <div class="panel-footer">
-                    <a href="trabajo.html"><img src="img/icons/48/linux.png" alt="Linux" /></a>
-                    <a href="trabajo.html"><img src="img/icons/48/server.png" alt="Servidores" /></a>
-                    <a href="trabajo.html"><img src="img/icons/48/kubernetes.png" alt="Kubernetes" /></a>
-    	            </div>
-    	          </div>
-    	      </div> -->
-          <div class="text-center col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <h2><a href="trabajo.html" class="work">Formador<br />Big Data y NoSQL</a></h2>
-              </div>
-              <div class="panel-body">
-                <p>MongoDB, Cassandra, Hadoop,<br />Spark, Elasticsearch, Kibana, etc.</p>
-              </div>
-              <div class="panel-footer">
-                <a href="trabajo.html"><img src="img/icons/48/machine-learning.png" alt="Machine Learning" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/no-sql.png" alt="NoSQL" /></a>
-                <a href="trabajo.html"><img src="img/icons/48/hadoop.png" alt="Hadoop" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <br />
-  </section><!-- /.container -->
-
-  <!--Servicios de Pronoide-->
-  <!--Iconos sacados de  iconsdb.com y flaticon.com
-Referencia de color: #325578-->
-  <section id="servicios-pronoide" class="container dark">
-    <div class="row">
-      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-        <h1>¿Qué servicios ofrecemos?</h1>
-        <p>Ofrecemos todos nuestros servicios Online/Remoto</p>
-        <!-- <div class="hashtags col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center">
-    <h2 style="color: #E04000;">#QuedateEnCasa</h2>
-    <p>Ofrecemos todos nuestros servicios Online/Remoto</p>
-   </div> -->
-        <div class="row">
-          <div class="col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default service">
-              <div class="panel-heading text-center">
-                <h2><img src="img\servicios\48\preventa.png" alt="Preventa de formación" /><strong>&nbsp;Preventa de
-                    formación</strong></h2>
-              </div>
-              <div class="panel-body">
-                <ul>
-                  <li>Toma de requisitos</li>
-                  <li>Elaboración de temarios</li>
-                  <li>Valoración del nivel de participantes</li>
-                  <li>Creación de ofertas y pliegos</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default service">
-              <div class="panel-heading text-center">
-                <h2><img src="img\servicios\48\acompañamiento.png"
-                    alt="Acompañamiento de personas y equipo" /><strong>&nbsp;Acompañamiento de personas y
-                    equipo</strong></h2>
-              </div>
-              <div class="panel-body">
-                <ul>
-                  <li>Coaching</li>
-                  <li>Code-reviews</li>
-                  <li>Auditorías técnicas</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xs-12 col-sm-6 col-md-4 col-lg-4">
-            <div class="panel panel-default service">
-              <div class="panel-heading text-center">
-                <h2><img src="img\servicios\48\ponentes.png" alt="Ponentes técnicos" /><strong>&nbsp;Ponentes
-                    técnicos</strong></h2>
-              </div>
-              <div class="panel-body">
-                <ul>
-                  <li>Impartición de cursos presenciales</li>
-                  <li>Impartición de cursos remotos</li>
-                  <li>Charlas, eventos y seminarios técnicos</li>
-                  <li>Workshops y laboratorios</li>
-                  <li>Cursos One on One (1 a 1)</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!--Otra fila-->
-        <div class="row">
-          <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-            <div class="panel panel-default">
-              <div class="panel-heading text-center">
-                <h2><img src="img\servicios\48\multimedia.png"
-                    alt="Creación y elaboración de contenidos" /><strong>&nbsp;Creación y elaboración de
-                    contenidos</strong></h2>
-              </div>
-              <div class="panel-body">
-                <ul>
-                  <li>Materiales de estudio: tutoriales, manuales, colecciones de ejercicios, etc</li>
-                  <li>Contenidos multimedia: videocursos, píldoras formativas, noticias y artículos</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
-            <div class="panel panel-default">
-              <div class="text-center panel-heading">
-                <h2><img src="img\servicios\48\gestion.png" alt="Gestión de Sistemas" /><b>&nbsp;Gestión de Sistemas</b>
-                </h2>
-              </div>
-              <div class="panel-body">
-                <ul>
-                  <li>Provisión y configuración de infraestructuras Cloud para cursos</li>
-                  <li>Creación de máquinas virtuales y entornos de formación</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <br />
-  </section>
-
-
-  <!-- nosotros -->
-  <section id="nosotros" class="container">
-    <!-- que-hacemos -->
-    <!--section id="que-hacemos" class="container dark"-->
-    <div class="row">
-      <!-- <div class="col-xs-12 col-sm-12 col-md-6 col-lg-5">
-            <img src="img/logo/pronoide-1-1000.png" alt="Logo de Pronoide"/>
-            <h2 class="text-center"><strong>Formación por y para profesionales del mundo tecnológico</strong></h2>
-          </div> -->
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 text-center">
-        <img src="img/logo/wordcloud1.png" alt="Tags de Pronoide" />
-      </div>
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-7">
-        <h1>¿Qué hacemos?</h1>
-        <h2><strong>Formación por y para profesionales del mundo tecnológico</strong></h2>
-        <p>Con todas las tecnologías y marcos disponibles hoy en día, una empresa puede dedicar
-          <strong>demasiado esfuerzo en analizar, comparar, y finalmente decidir cuál es el mejor stack técnico</strong>
-          para construir sus proyectos, o desarrollar su negocio.
-        </p>
-        <p>Nuestros servicios de consultoría y formación pueden ayudar a su compañía en esta tarea.
-          Tenemos <strong>más de 15 años de experiencia</strong> en el desarrollo y sistemas,
-          y <strong>cerca de 80.000 horas de cursos de formación</strong> impartidos
-          en más de 2.400 eventos formativos a profesionales de la industria.</p>
-        <br /> <br /> <br />
-      </div>
-    </div>
-  </section><!-- /.container -->
-
-
-  <!--Iconos sacados de  iconsdb.com y flaticon.com
-Referencia de color: #325578-->
-  <section id="formadores-pronoide" class="container dark">
-    <div class="row">
-      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-        <h1>¿Quién lo hace?</h1>
-        <p>Nuestros formadores (<a href="nuestro-equipo.html" style="text-decoration: none;">ver equipo completo</a>)
-        </p>
-        <!--banner profes-->
-        <div class="banner-container">
-          <!-- <a class="prev prev-prof">&#10094;</a> -->
-          <button type="button" class="prev prev-profe btn btn-prev-panel-profe">&#10094;</button>
-          <div class="slideshow-container center">
-
-
-            <!--nuestros profes 1-->
-            <!-- <a href="nuestro-equipo.html"> -->
-
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1144193151/ngel+Villalba+Fern+ndez">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Ángel Villalba Fernández</h2>
-                    <br />
-                    <img src="img/team/angel-villalba-fernandez-paniagua.jpg" alt="Ángel Villalba Fernández" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">3.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1168408662/Luis+Ram+n+lvarez+Gonz+lez">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Luis Ramón Álvarez</h2>
-                    <br />
-                    <img src="img/team/LRA.jpg" alt="Luis Ramón Álvarez" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">10.000 horas</b>
-                      de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1168408753/Rub+n+Garc+a+G+mez">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Rubén Gómez García</h2>
-                    <br />
-                    <img src="img/team/ruben-gomez.jpg" alt="Rubén Gómez García" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">7.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <!-- <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1168343187/Ram+n+Rubio+Hortelano">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Ramón Rubio Hortelano</h2>
-                    <br />
-                    <img src="img/team/ramon-rubio-hortelano.jpg" alt="Ramón Rubio Hortelano" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">2.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div> -->
-
-            <!-- </a> -->
-
-
-
-            <!--nuestros profes 2-->
-            <!-- <a href="nuestro-equipo.html"> -->
-
-
-            <!-- <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1144225992/Silvano+Gil+P+rez">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Silvano Gil Pérez</h2>
-                    <br />
-                    <img src="img/team/SilvanoGil.png" alt="Silvano Gil Pérez" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">8.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div> -->
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1168408867/Manuel+Tom+s+Ortega+S+nchez">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Manuel Tomás Ortega</h2>
-                    <br />
-                    <img src="img/team/manuel-tomas-ortega.jpg" alt="Manuel Tomás Ortega" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">3.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Benjamín Bruña González</h2>
-                    <br />
-                    <img src="img/team/benjamin-bruña.jpg" alt="Benjamín Bruña González" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">1.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-          <!--   <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Nadia Molina Gil</h2>
-                    <br />
-                    <img src="img/team/Nadia_Molina.jpg" alt="Nadia Molina Gil" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">500 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div> -->
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Plutarco Naranjo</h2>
-                    <br />
-                    <img src="img/team/plutarco-naranjo.jpg" alt="Plutarco Naranjo" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">1.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Félix de Pablo Lobo</h2>
-                    <br />
-                    <img src="img/team/felix-de-pablo-lobo.jpg" alt="Félix de Pablo Lobo" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">5.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <!-- </a> -->
-
-
-            <!--nuestros profes 3-->
-
-            <!-- <a href="nuestro-equipo.html"> -->
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Germán Caballero</h2>
-                    <br />
-                    <img src="img/team/german-caballero-rodriguez.jpg" alt="Germán Caballero" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">3.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Pedro Hernández</h2>
-                    <br />
-                    <img src="img/team/pedro-hernandez.png" alt="Pedro Hernández" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">1.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <!-- <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-          <a href="nuestro-equipo.html">
-            <div class="panel panel-default profe">
-              <div class="panel-body profes">
-                <h2 style="color: #E04000;">Daniel Rojo</h2>
-                <br/>
-                <img src="img/team/daniel-rojo-perez.jpg" alt="Daniel Rojo" />
-                <br/><br/>
-                <h3>Más de
-                <b style="color: #E04000;">3.000 horas</b> de experiencia</h3>
-              </div>
-            </div>
-          </a>
-        </div> -->
-
-            <div class="panel-profe col-xs-12 col-sm-6 col-md-4 col-lg-3 text-center">
-              <a href="nuestro-equipo.html">
-                <div class="panel panel-default profe">
-                  <div class="panel-body profes">
-                    <h2 style="color: #E04000;">Jorge Arévalo</h2>
-                    <br />
-                    <img src="img/team/jorge-arevalo.jpg" alt="Jorge Arévalo" />
-                    <br /><br />
-                    <h3>Más de
-                      <b style="color: #E04000;">1.000 horas</b> de experiencia
-                    </h3>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <!-- </a> -->
-
-
-          </div>
-          <button type="button" class="next next-prof btn btn-next-panel-profe">&#10095;</button>
-        </div>
-        <!--cierre banner-->
-        <br /><br />
-      </div>
-  </section>
-
-  <!-- como-lo-hacemos -->
-  <section id="como-lo-hacemos" class="container">
-    <div class="row">
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-7">
-        <h1>¿Cómo lo hacemos?</h1>
-        <p>Usamos los <strong>lenguajes, plataformas y herramientas</strong> que están presentes en las empresas,
-          para desarrollar, mejorar o apoyar los procesos de negocio.</p>
-        <p>La teoría esta por todas partes, así que tratamos de enseñar de una manera práctica,
-          <strong>con ejemplos y soluciones</strong>. A menudo empezamos nuestro curso con un caso de uso
-          o una historia de usuario de la propia empresa, y después lo desarrollamos en el aula.
-        </p>
-        <blockquote>"Quien se atreve a enseñar, nunca debe dejar de aprender"<br />
-          (John Cotton Dana)</blockquote>
-        <br />
-        <br />
-        <br />
-      </div>
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 text-center">
-        <img src="img/logo/herramientas.png" alt="Herramientas" />
-      </div>
-    </div>
-  </section><!-- /.container -->
-
-  <!-- donde estamos -->
-  <!--<section id="donde-estamos" class="container dark">
-        <div class="row">
-          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-7">
-            <h1>¿Dónde estamos?</h1>
-            <p>Hemos sido ponentes en ediciones anteriores del <a href="https://www.youtube.com/watch?v=XUeEam--4Qo">Greach</a>,
-              y del <a href="http://2014.codemotion.es/en/agenda.html?recommended=#day2/seguridad-de-las-aplicaciones-web-con-spring-security-3x">Codemotion</a>
-              y en muchos otros eventos de la comunidad de desarrolladores: <a href="http://lanyrd.com/profile/pronoide_fer/past/"> presencia en pasados eventos</a>.</p>
-            <p>Hemos sido patrocinadores del <a href="http://www.springio.net/">Spring I/O 2015</a>
-              , del <a href="http://greachconf.com/">Greach 2015</a>
-              y del <a href="http://greachconf.com/">Greach 2016</a>.</p>
-            <p>Patrocinamos también el <a href="http://2017.greachconf.com/#tile_sponsors">Greach 2017</a>
-              y a la comunidad de <a href="http://hackathonlovers.com/">Hackathon Lovers</a>.</p>
-          </div>
-          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-5">
-            <img src="img/others/logos-eventos.png" alt="Logos de eventos"/>
-          </div>
-        </div>
-      </section>-->
-  <!-- /.container -->
-
-  <!-- a-donde-vamos -->
-  <section id="a-donde-vamos" class="container dark">
-    <div class="row">
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-7">
-        <h1>¿A dónde vamos?</h1>
-        <p>Nuestro trabajo principal es proporcionar una formación de calidad para los profesionales de TI.
-          Estamos enfocados en España, pero nuestro objetivo es hacer lo mismo <strong>en el resto de Europa</strong>.
-        </p>
-        <p>Hemos contribuido esporádicamente en <strong>eventos y proyectos</strong>,
-          y queremos aumentar esta contribución en el futuro. También queremos ofrecer de una manera abierta,
-          <strong>el material de nuestros cursos</strong> a cualquier persona interesada.
-        </p>
-        <br /> <br /> <br />
-      </div>
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-5">
-        <div class="img-border-radius">
-          <img src="img/others/fernando-en-clase.jpg" alt="Fernando dando clase" />
-        </div>
-      </div>
-    </div>
-  </section><!-- /.container -->
-
-  <!--Ideario-->
-  <!--<section id="nuestro-ideario" class="container">
-    <h1>Nuestro ideario</h1>
-    <div class="row">
-      <div class="col-xs-12 col-md-6">
-        <ul>
-          <li>Las personas valen más que el dinero. Tratamos a la gente de una manera justa.</li>
-          <li>Nos apasiona la tecnología y la innovación. Trabajar es divertido.</li>
-          <li>Somos un equipo, tus problemas son nuestros problemas.</li>
-          <li>Los problemas, cuanto antes mejor.</li>
-          <li>Los grandes cambios nunca pueden ser urgentes, sino que han de hacerse de forma constante y paso a paso.</li>
-        </ul>
-      </div>
-      <div class="col-xs-12 col-md-6">
-        <ul>
-          <li>No queremos héroes, los esfuerzos son puntuales.</li>
-          <li>Enseñar nos ayuda a aprender, y... ¡Hay tanto que aprender!</li>
-          <li>Compartir nuestros conocimientos es una manera de cambiar el mundo en el que vivimos.</li>
-          <li>Ayudamos a mejorar la vida profesional de nuestro alumnos.</li>
-          <li>Ser transparentes, legales y honrados nos permite demandar el mismo trato de nuestros compañeros, alumnos,
-            clientes, proveedores y de la sociedad.</li>
-        </ul>
-        <br/><br/>
-      </div>
-    </div>
-  </section>-->
-  <!-- /.container -->
-
-    <footer id="contacto">
-      <p>
-        <a href="mailto:info@pronoide.com"><img src="img/icons/48/social-white/email.png" alt="Email"></a>
-        <a href="http://blog.pronoide.es" target="_blank"><img src="img/icons/48/social-white/rss.png" alt="Blog"></a>
-        <a href="https://www.linkedin.com/company/pronoide" target="_blank"><img src="img/icons/48/social-white/linkedin.png" alt="LinkedIn"></a>
-        <a href="https://github.com/pronoide" target="_blank"><img src="img/icons/48/social-white/github.png" alt="GitHub"></a>
-        <a href="https://twitter.com/pronoide" target="_blank"><img src="img/icons/48/social-white/twitter.png" alt="Twitter"></a>
-        <a href="https://www.facebook.com/pronoide" target="_blank"><img src="img/icons/48/social-white/facebook.png" alt="Facebook"></a>
-        <a href="https://www.youtube.com/user/pronoide" target="_blank"><img src="img/icons/48/social-white/youtube.png" alt="Youtube"></a>
-        <a href="https://www.instagram.com/pronoidesl/" target="_blank"><img src="img/icons/48/social-white/instagram.png" alt="Instagram"></a>
-      </p>
-      <p>
-        <a href="https://goo.gl/maps/mnTWcLdT6Yh1HHfCA">
-          Paseo de los Sauces nº 12, 9 dcha, 28668, Boadilla del Monte, Madrid (España)</a>
-          <!-- - CIF: B 83505032 - -->
-          <a href="callto:+34910513058"><img src="img/icons/48/social-white/phone-bis.png" alt="Teléfono"/>+34 91 051 30 58</a>
-      </p>
-      <p><h5>© 2026 Pronoide S.L. Todos los derechos reservados |
-        <a href="https://pronoide.atlassian.net/wiki/spaces/CAT/pages/1101856864/Notas+legales+y+privacidad"> Notas legales y privacidad</a></h5></p>
-      <br/>
-      </footer>
-
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-  <script src="./cookies/scriptsCookies.js"></script>
-  <script src="./cookies/cookiesAnalytics.js"></script>
-  <script src="./cookies/cookies.js"></script>
-
-    <script>
-    window.onload = function(){
-
-        var scrollValue, speed = 2000;
-
-        // hide menu after click on mobile
-        $('.navbar .nav > li > a').click(function(){
-
-            $('.navbar-collapse.in')
-              .removeClass('in').addClass('collapse').css('height', '0');
-        });
-
-        // go to section
-        $('.navbar .nav > li > a').on('click', goSection);
-
-        function goSection(e){
-            var selectedSection = $(this).attr('href');
-            var posY = $(selectedSection).offset().top;
-            $('html, body')
-              .animate({ scrollTop: posY}, {duration:speed, easing: 'easeOutSine'});
-            e.preventDefault();
-        }
-
-        document.addEventListener('scroll', parallax);
-
-        function parallax() {
-            scrollValue = $('html').scrollTop() || $('body').scrollTop();
-            $('section').each(function (){
-                $(this).css(
-                  { backgroundPosition:
-                   'center '+((scrollValue - $(this).offset().top) * .9)+'px' });
-            });
-      }
-
-    }
-  </script>
-
-
-</body>
-
-</html>
+ </div>
+</header>
+<main id="inicio">
+<section class="hero">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Formación tecnológica para empresas</div>
+   <h1>Más conocimiento.<br><span>Mejores equipos.</span></h1>
+   <p>Ayudamos a las organizaciones a desarrollar las competencias tecnológicas y profesionales que necesitan para avanzar. Formación práctica, especializada y conectada con los retos reales del trabajo.</p>
+   <div class="actions"><a class="btn" href="#contacto">Diseñemos tu formación <span aria-hidden="true">→</span></a><a class="btn outline" href="#formacion">Explorar áreas formativas</a></div>
+   <div class="hero-note">Formación por profesionales para profesionales.</div>
+  </div>
+  <div class="hero-photo">
+   <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Profesionales colaborando alrededor de una mesa en una sesión de trabajo y aprendizaje">
+   <div class="photo-tag"><strong>Aprender haciendo</strong><span>Conocimiento aplicable desde el primer día.</span></div>
+  </div>
+ </div>
+</section>
+<div class="stats"><div class="container stats-grid">
+ <div class="stat"><strong>20+</strong><span>años de experiencia</span></div>
+ <div class="stat"><strong>120.000+</strong><span>horas impartidas</span></div>
+ <div class="stat"><strong>4.000+</strong><span>cursos realizados</span></div>
+ <div class="stat"><strong>150+</strong><span>cursos especializados</span></div>
+</div></div>
+<section class="areas" id="formacion">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Qué enseñamos</div><h2>Las tecnologías que mueven tu negocio.</h2><p>Un catálogo amplio y en evolución, organizado en áreas para que encuentres la formación que necesita cada equipo.</p></div>
+  <div class="area-grid">
+   <article class="area"><div class="ico">✳</div><h3>Inteligencia Artificial y Datos</h3><p>IA generativa, Machine Learning, Data Engineering, Big Data, analítica y Business Intelligence.</p></article>
+   <article class="area"><div class="ico">⌘</div><h3>Desarrollo de software</h3><p>Python, Java, Spring, .NET, desarrollo web, móvil, arquitectura y patrones de diseño.</p></article>
+   <article class="area"><div class="ico">☁</div><h3>Cloud y DevOps</h3><p>AWS, Azure, Docker, Kubernetes, automatización, CI/CD e infraestructura como servicio.</p></article>
+   <article class="area"><div class="ico">▣</div><h3>QA y Ciberseguridad</h3><p>Testing funcional y automatizado, calidad del software, seguridad web y buenas prácticas.</p></article>
+   <article class="area"><div class="ico">◎</div><h3>Power Skills</h3><p>Comunicación, productividad, trabajo en equipo, liderazgo, gestión de conflictos y presentaciones eficaces.</p></article>
+   <article class="area"><div class="ico">↗</div><h3>Metodologías y especialidades</h3><p>Agilidad, gestión de proyectos, accesibilidad, hackathons y tecnologías específicas.</p></article>
+  </div>
+  <div style="margin-top:26px"><a class="btn outline" href="catalogo.html">Explorar cursos y tecnologías →</a></div>
+ </div>
+</section>
+<section id="metodologia">
+ <div class="container split">
+  <div><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=85" alt="Formadora acompañando a un equipo profesional durante una actividad colaborativa"></div>
+  <div>
+   <div class="eyebrow">Cómo trabajamos</div><div class="section-head" style="margin-bottom:0"><h2>Menos teoría aislada. Más práctica real.</h2><p>La formación funciona cuando conecta con el día a día de las personas y los retos de la organización.</p></div>
+   <div class="feature-list">
+    <div class="feature"><div class="ico">◈</div><div><h3>Formadores que trabajan con tecnología</h3><p>Especialistas en sus materias, con experiencia y conocimiento aplicado.</p></div></div>
+    <div class="feature"><div class="ico">✓</div><div><h3>Ejercicios y escenarios reales</h3><p>Prácticas, laboratorios y casos inspirados en situaciones del entorno profesional.</p></div></div>
+    <div class="feature"><div class="ico">◎</div><div><h3>Contenidos adaptados</h3><p>Ajustamos nivel, temario y profundidad a los objetivos de cada equipo.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="formats">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Una formación que encaja</div><h2>El formato adecuado para cada necesidad.</h2><p>Desde una sesión intensiva hasta un itinerario de aprendizaje para transformar las capacidades de un equipo.</p></div>
+  <div class="format-grid">
+   <div class="format"><b>Presencial</b><span>Interacción directa, colaboración y práctica compartida.</span></div>
+   <div class="format"><b>Online en directo</b><span>Formación remota con acompañamiento del formador.</span></div>
+   <div class="format"><b>One to One</b><span>Aprendizaje individual, adaptado al perfil y ritmo de cada persona.</span></div>
+   <div class="format"><b>Mixta y a medida</b><span>Programas combinados, talleres, workshops y hackathons.</span></div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Por qué formar a tu equipo</div><h2>La tecnología cambia. Las capacidades marcan la diferencia.</h2><p>La formación ayuda a convertir nuevas herramientas y conocimientos en mejores formas de trabajar.</p></div>
+  <div class="value-grid">
+   <article class="value"><div class="ico">↗</div><h3>Equipos preparados</h3><p>Desarrolla competencias técnicas y profesionales para afrontar nuevos retos.</p></article>
+   <article class="value"><div class="ico">⚡</div><h3>Más productividad</h3><p>Mejora procesos, aprovecha herramientas y lleva las buenas prácticas al trabajo diario.</p></article>
+   <article class="value"><div class="ico">✦</div><h3>Adaptación continua</h3><p>Actualiza conocimientos ante la evolución de la IA y el ecosistema tecnológico.</p></article>
+  </div>
+ </div>
+</section>
+<section class="extra" id="soluciones">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Más que cursos</div><h2>Acompañamos a tu equipo antes, durante y después.</h2><p>Combinamos formación con servicios que ayudan a definir necesidades, practicar y aplicar el conocimiento.</p></div>
+  <div class="extra-grid">
+   <article class="extra-card"><h3>Consultoría y preventa formativa</h3><p>Análisis de necesidades, definición de temarios, valoración de niveles y diseño de itinerarios.</p></article>
+   <article class="extra-card"><h3>Acompañamiento técnico</h3><p>Code reviews, auditorías técnicas, coaching y apoyo a personas y equipos.</p></article>
+   <article class="extra-card"><h3>Contenidos y workshops</h3><p>Materiales, laboratorios, videocursos, charlas, seminarios y talleres especializados.</p></article>
+   <article class="extra-card"><h3>Entornos de formación</h3><p>Infraestructura cloud, máquinas virtuales y entornos preparados para practicar.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="extra" id="conocimiento">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Ideas y recursos</div><h2>Aprender también es compartir conocimiento.</h2><p>Reflexiones, tendencias y consejos para quienes impulsan el aprendizaje y la evolución tecnológica en sus equipos.</p></div>
+  <div class="extra-grid">
+   <article class="extra-card"><h3>Formación presencial en la era de la IA</h3><p>Por qué el aprendizaje compartido, la práctica y la interacción siguen aportando valor.</p></article>
+   <article class="extra-card"><h3>Power Skills para profesionales IT</h3><p>Las habilidades humanas que complementan el conocimiento técnico.</p></article>
+   <article class="extra-card"><h3>Formación One to One</h3><p>Aprendizaje adaptado al nivel, los objetivos y el ritmo de cada profesional.</p></article>
+   <article class="extra-card"><h3>QA: calidad desde el desarrollo</h3><p>Pruebas, automatización y prácticas para construir software más fiable.</p></article>
+  </div>
+  <div style="margin-top:26px"><a class="btn outline" href="conocimiento.html">Explorar ideas y recursos →</a></div>
+ </div>
+</section>
+
+<section id="equipo">
+ <div class="container split">
+  <div><div class="eyebrow">Las personas detrás del conocimiento</div><div class="section-head"><h2>Profesionales que enseñan desde la experiencia.</h2><p>Un equipo técnico con especialización en desarrollo, datos, IA, cloud, DevOps, testing y seguridad.</p></div><a class="btn outline" href="equipo.html">Conoce a nuestros formadores →</a></div>
+  <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Equipo de profesionales colaborando en un entorno de trabajo">
+ </div>
+</section>
+<section class="clients" id="clientes">
+ <div class="container">
+  <div class="eyebrow">Experiencia compartida</div><div class="section-head" style="margin:12px auto 16px"><h2>Empresas que han confiado en Pronoide.</h2></div>
+  <p class="client-intro">Hemos colaborado con organizaciones de distintos sectores en proyectos de formación y desarrollo de capacidades tecnológicas.</p>
+  <div class="client-logos" aria-label="Algunos clientes de Pronoide">
+   <div class="logo-box">Bankinter</div><div class="logo-box">ADIF</div><div class="logo-box">Sanitas</div><div class="logo-box">Prosegur</div><div class="logo-box">Comunidad de Madrid</div>
+   <div class="logo-box">Canal de Isabel II</div><div class="logo-box">Deimos</div><div class="logo-box">Arsys</div><div class="logo-box">Madrid</div><div class="logo-box">CasER</div>
+  </div>
+  <p class="client-note">Selección de organizaciones mostradas en la presentación corporativa. Los nombres se muestran como texto, no como logotipos oficiales.</p>
+ </div>
+</section>
+<section class="extra" id="preguntas"><div class="container"><div class="section-head"><div class="eyebrow">Preguntas frecuentes</div><h2>Antes de diseñar tu formación.</h2></div><div class="faq-grid">
+<details><summary>¿Podéis adaptar los cursos a nuestro stack tecnológico?</summary><p>Sí. La propuesta se define a partir de las tecnologías, el nivel de los participantes y los objetivos del equipo.</p></details>
+<details><summary>¿Qué modalidades de formación ofrecéis?</summary><p>Presencial, online en directo, One to One y formatos mixtos, según las necesidades del proyecto.</p></details>
+<details><summary>¿Podéis diseñar un itinerario para varios equipos?</summary><p>Podemos analizar perfiles y objetivos y proponer cursos o itinerarios diferenciados.</p></details>
+<details><summary>¿Cómo solicitamos una propuesta?</summary><p>Completa el formulario de solicitud con la tecnología, modalidad y número aproximado de participantes.</p></details>
+</div></div></section><section class="cta" id="contacto">
+ <div class="container"><div class="cta-panel">
+  <div><div class="eyebrow" style="color:#ff9c79">Hablemos de tu equipo</div><h2>¿Qué necesita aprender tu empresa?</h2><p>Cuéntanos tus objetivos y te ayudaremos a diseñar una propuesta formativa ajustada a tus personas, tecnologías y retos.</p></div>
+  <a class="btn" href="solicitar-formacion.html">Contactar con Pronoide →</a>
+ </div></div>
+</section>
+</main>
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div><div class="footer-brand">pronoide formación</div><p>Formación por profesionales para profesionales del mundo tecnológico.<br>Más conocimiento en tu empresa.</p></div>
+   <div><h4>Contacto</h4><div class="footer-links"><a href="mailto:info@pronoide.com">info@pronoide.com</a><a href="tel:+34910513058">+34 91 051 30 58</a><span>Madrid, España</span></div></div>
+   <div><h4>Explora</h4><div class="footer-links"><a href="#formacion">Áreas formativas</a><a href="#metodologia">Metodología</a><a href="#soluciones">Servicios</a><a href="https://www.pronoide.com/" target="_blank" rel="noopener">Web actual / catálogo</a></div></div>
+  </div>
+  <div class="copyright"><span>© 2026 Pronoide Formación S.L. Todos los derechos reservados.</span><span>Privacidad · Aviso legal · Cookies</span></div>
+ </div>
+</footer>
+</body></html>

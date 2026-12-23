@@ -1,0 +1,67 @@
+/* Estilos de las páginas generadas del catálogo (catálogo, categorías y cursos).
+   Complementan los estilos base que cada página lleva en línea, copiados de catalogo.html. */
+
+/* Migas de pan */
+/* Es un <nav>: se anulan los estilos que la página da a «nav» para el menú principal. */
+.migas{display:flex;flex-wrap:wrap;flex-direction:row;align-items:center;gap:8px;position:static;padding:0;background:none;border:0;font-size:.85rem;font-weight:500;color:var(--muted);margin-bottom:18px}
+.migas a{color:var(--muted);text-decoration:underline}
+.migas a:hover{color:var(--orange)}
+
+/* Imagen de la cabecera (logo del curso o imagen del área) */
+.hero-media{display:grid;place-items:center;background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:32px;max-width:380px;margin-left:auto}
+.hero-media img{max-height:220px;width:auto}
+@media(max-width:850px){.hero-media{margin-left:0;max-width:260px;padding:24px}.hero-media img{max-height:140px}}
+
+/* Etiquetas de duración y perfil */
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:.8rem;background:#f3f6f8;border-radius:999px;padding:6px 12px;color:#536174;font-weight:650}
+.hero .chips{margin-top:18px}
+.hero .chips span{background:#fff;border:1px solid var(--line)}
+
+/* Tarjetas de curso y de área */
+.course-cards,.area-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.course-cards[hidden],.area-cards[hidden],#areas-lista[hidden]{display:none}
+.course-card,.area-card{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}
+.course-card:hover,.area-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2c2b1}
+.course-card .logo{height:56px;display:flex;align-items:center}
+.course-card .logo img{max-height:56px;width:auto}
+.course-card h3,.area-card h3{margin:0;color:var(--navy);font-size:1.12rem;line-height:1.3}
+.course-card p{margin:0;color:var(--muted);font-size:.93rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.course-card .chips{margin-top:auto}
+.course-card .ver{font-weight:750;color:var(--orange);font-size:.9rem}
+.area-card{flex-direction:row;align-items:center;gap:16px;padding:18px}
+.area-card img{width:72px;height:72px;object-fit:contain;border-radius:12px;flex:none}
+.area-card p{margin:4px 0 0;color:var(--muted);font-size:.88rem}
+.code{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;font-weight:850;color:var(--orange)}
+
+/* Ficha del curso */
+.detail-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:50px}
+.detail-aside{background:#f4f7fa;padding:28px;border-radius:18px;align-self:start}
+.detail-aside h3{color:#17243b;margin:22px 0 7px}
+.detail-aside h3:first-child{margin-top:0}
+.detail-aside p{color:#657286;margin:0}
+.detail-aside .btn{width:100%;margin-top:24px}
+.ficha h2{color:var(--navy);margin:34px 0 12px;font-size:1.5rem}
+.ficha h2:first-child{margin-top:0}
+.prose{color:#526176}
+.prose p{margin:0 0 10px}
+.prose ul,.prose ol{padding-left:22px;line-height:1.8;margin:0 0 10px}
+.prose ol ol{list-style:lower-alpha;margin:4px 0 8px}
+.prose strong{color:var(--ink)}
+.prose a{color:var(--blue);text-decoration:underline;word-break:break-all}
+@media(max-width:700px){.detail-grid{grid-template-columns:1fr;gap:30px}}
+
+/* Buscador */
+.buscador{display:grid;gap:14px;margin-bottom:22px}
+.buscador input[type=search]{width:100%;padding:16px 18px;border:1px solid #d9e0e8;border-radius:13px;font:inherit;font-size:1rem}
+.buscador .filtros{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.buscador label{display:grid;gap:5px;font-size:.8rem;font-weight:750;color:var(--navy)}
+.buscador select{padding:10px 12px;border:1px solid #d9e0e8;border-radius:10px;font:inherit;font-size:.92rem;background:#fff;color:#435168;min-width:170px;max-width:300px;width:100%}
+@media(max-width:600px){.buscador .filtros>label{flex:1 1 100%}.buscador select{max-width:none}}
+.buscador input:focus,.buscador select:focus{outline:2px solid #f4b29b;border-color:var(--orange)}
+.buscador button[type=reset]{border:1px solid #d9e0e8;background:#fff;color:#435168;border-radius:999px;padding:9px 15px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.buscador button[type=reset]:hover{border-color:var(--orange);color:var(--orange)}
+.buscador button[hidden]{display:none}
+.contador{color:var(--muted);font-size:.9rem;margin:0 0 18px;min-height:1.4em}
+.hero-note a{text-decoration:underline}
+.hero-note a:hover{color:var(--orange)}
